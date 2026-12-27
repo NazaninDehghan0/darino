@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# دارینو | بازارگاه اجاره‌ی کالا
 
-## Getting Started
+دارینو تجربه‌ی جست‌وجو و کشف کالا برای اجاره را در یک رابط فارسی و راست‌چین ارائه می‌کند. این مخزن در حال توسعه است؛ قابلیت‌های معامله‌ی آنلاین هنوز فعال نیستند و این نسخه پرداخت یا رزرو واقعی انجام نمی‌دهد.
 
-First, run the development server:
+## اجرا
+
+پیش‌نیاز: Node.js 20.9 یا جدیدتر و npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+برای ساخت نسخه‌ی انتشار:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## امکانات قابل استفاده در این نسخه
 
-## Learn More
+- صفحه‌ی اصلی responsive فارسی/RTL و صفحه‌ی مرور انگلیسی در `/en`
+- جست‌وجوی عنوان، دسته‌بندی و شهر، فیلتر دسته‌بندی، و علاقه‌مندی موقت در مرورگر
+- صفحات جزئیات شش کالای نمونه
+- صفحات معرفی، تماس، پرسش‌های پرتکرار، شرایط و حریم خصوصی
+- جریان ورود نمایشی؛ کد نمایشی `۱۲۳۴۵۶` است و پیامکی ارسال یا حسابی ذخیره نمی‌شود
 
-To learn more about Next.js, take a look at the following resources:
+## محدودیت‌های این نسخه
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+هیچ backend یا PostgreSQL، احراز هویت پایدار، رزرو، تقویم، پیام‌رسان، پنل مدیریت، پرداخت، قرارداد، بارگذاری تصویر، اعلان یا رسیدگی به اختلاف پیاده‌سازی نشده است. متن و قیمت کالاها داده‌ی نمونه‌اند. سرویس‌های مالی/هویتی واقعی متصل نیستند. تصاویر از تصاویر عمومی Unsplash بارگذاری می‌شوند و فونت Vazirmatn از Google Fonts دریافت می‌شود.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+جزئیات در [راهنمای کاربر](docs/USER_GUIDE.md)، [معماری](docs/ARCHITECTURE.md) و [وضعیت انتشار](docs/DEPLOYMENT.md).

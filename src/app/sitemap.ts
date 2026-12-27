@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function sitemap(): MetadataRoute.Sitemap { const base=process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"; const fixed=["","en","about","contact","terms","privacy","rental-terms","faq"].map(path=>({url:path?`${base}/${path}`:base,lastModified:new Date()})); const listings=["camera","projector","camping","drill","console","speaker"].map(id=>({url:`${base}/listing/${id}`,lastModified:new Date()})); return [...fixed,...listings]; }
